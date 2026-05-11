@@ -1,0 +1,478 @@
+{
+  "name": "Wool Cruch",
+  "domain": "woolcruch.com",
+  "slug": "woolcruch",
+  "genre": "Puzzle",
+  "iframeUrl": "/game/index.html",
+  "embedUrl": "https://html5.gamemonetize.co/f390yfpz2lyb6am5tga5pz1x1avb64fc/",
+  "embedSource": "GameMonetize - running wool",
+  "seo": {
+    "title": "Wool Cruch Online - Free Wool Puzzle Game",
+    "description": "Play Wool Cruch online free and guide a growing wool bundle through careful routes, colour pickups, and light puzzle challenges.",
+    "keywords": [
+      "Wool Cruch",
+      "Wool Cruch online",
+      "wool puzzle game",
+      "free browser puzzle",
+      "yarn game online",
+      "no download puzzle game"
+    ]
+  },
+  "homepage": {
+    "heroHeadline": "Play Wool Cruch Online",
+    "heroSubtitle": "Guide the wool, avoid hazards, and collect enough thread to finish each route cleanly.",
+    "lede": "Wool Cruch is a free browser game about careful movement, timing, and route choices. Each run asks you to collect thread while avoiding obstacles that can cut your progress short.",
+    "stats": [
+      {
+        "value": "Thread",
+        "label": "Collection Runs"
+      },
+      {
+        "value": "Touch",
+        "label": "Simple Controls"
+      },
+      {
+        "value": "0",
+        "label": "Downloads Needed"
+      },
+      {
+        "value": "100%",
+        "label": "Free Forever"
+      }
+    ],
+    "about": {
+      "kicker": "What is Wool Cruch?",
+      "headline": "A focused free puzzle game for quick browser sessions.",
+      "paragraph1": "Wool Cruch is a free browser game about careful movement, timing, and route choices. Each run asks you to collect thread while avoiding obstacles that can cut your progress short.",
+      "paragraph2": "The page is designed for instant play with clear guidance, useful tips, and no account requirement. Open the game, learn the loop, and improve through short repeatable sessions."
+    },
+    "howToPlay": {
+      "headline": "Master Wool Cruch with steady decisions.",
+      "subheading": "Learn the objective, control the pace, and improve one habit at a time."
+    },
+    "steps": [
+      {
+        "icon": "folder",
+        "title": "Open the Game",
+        "desc": "Go to the Play page and let the browser game load in the local game window."
+      },
+      {
+        "icon": "eye",
+        "title": "Read the Objective",
+        "desc": "Watch the first screen carefully so you know what the game rewards and what to avoid."
+      },
+      {
+        "icon": "refresh",
+        "title": "Play a Test Round",
+        "desc": "Use the opening run to learn controls rather than chasing a perfect score."
+      },
+      {
+        "icon": "puzzle",
+        "title": "Plan the Next Move",
+        "desc": "Slide through the lane, gather thread balls, and steer away from obstacles. The challenge comes from reading the route early and choosing the safest line before space closes down."
+      },
+      {
+        "icon": "check-circle",
+        "title": "Improve and Replay",
+        "desc": "After each attempt, fix one mistake and replay with a clearer plan."
+      }
+    ],
+    "categories": [
+      {
+        "name": "First Thread",
+        "icon": "star",
+        "color": "#10b981",
+        "bg": "#d1fae5",
+        "img": "/level-thumbs/category-1.webp"
+      },
+      {
+        "name": "Clean Route",
+        "icon": "target",
+        "color": "#3b82f6",
+        "bg": "#dbeafe",
+        "img": "/level-thumbs/category-2.webp"
+      },
+      {
+        "name": "Tangle Solver",
+        "icon": "zap",
+        "color": "#f59e0b",
+        "bg": "#fef3c7",
+        "img": "/level-thumbs/category-3.webp"
+      },
+      {
+        "name": "Pattern Expert",
+        "icon": "trophy",
+        "color": "#8b5cf6",
+        "bg": "#ede9fe",
+        "img": "/level-thumbs/category-4.webp"
+      },
+      {
+        "name": "Wool Master",
+        "icon": "crown",
+        "color": "#ef4444",
+        "bg": "#fee2e2",
+        "img": "/level-thumbs/category-5.webp"
+      }
+    ],
+    "features": [
+      {
+        "icon": "bolt",
+        "title": "Instant Browser Play",
+        "desc": "Start from the Play page without installing an app or creating an account."
+      },
+      {
+        "icon": "target",
+        "title": "Clear Skill Loop",
+        "desc": "Every round gives direct feedback so better planning quickly becomes visible."
+      },
+      {
+        "icon": "device",
+        "title": "Desktop and Mobile Ready",
+        "desc": "The local wrapper keeps the game framed cleanly across modern browsers."
+      },
+      {
+        "icon": "image",
+        "title": "Readable Game Space",
+        "desc": "Simple objectives and visual feedback make the first session easy to understand."
+      },
+      {
+        "icon": "shield",
+        "title": "Family-Friendly Site Copy",
+        "desc": "No account prompts, chat rooms, or user-submitted content are added by this site."
+      },
+      {
+        "icon": "music",
+        "title": "Short Session Friendly",
+        "desc": "Play for a few minutes, pause at a natural break, and return later without setup."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Wool Cruch?",
+        "a": "Wool Cruch is a free puzzle browser game focused on wool collection and obstacle planning. It runs through the Play page with no local installation."
+      },
+      {
+        "q": "Is Wool Cruch free?",
+        "a": "Yes. The game page is free to open and does not require a paid account on this site."
+      },
+      {
+        "q": "Does Wool Cruch work on mobile?",
+        "a": "Yes. The game is loaded in a responsive browser frame, though performance depends on the device and connection."
+      },
+      {
+        "q": "How many levels are there?",
+        "a": "The embedded HTML5 game controls its own level count and progression. Use the first few rounds to learn the loop before pushing deeper."
+      },
+      {
+        "q": "Is Wool Cruch safe for kids?",
+        "a": "The surrounding site avoids chat, accounts, and user-generated content. Parents should still supervise third-party game ads and normal screen time."
+      },
+      {
+        "q": "Do I need an account?",
+        "a": "No. Open the Play page and start in the browser."
+      }
+    ],
+    "cta": {
+      "headline": "Start a clean run now.",
+      "subtext": "Open the game, learn the loop, and improve with each short session."
+    }
+  },
+  "playPage": {
+    "howItWorksSubtitle": "Three simple steps to start playing",
+    "steps": [
+      {
+        "title": "Open Wool Cruch",
+        "desc": "Load the Play page and wait for the game frame to finish."
+      },
+      {
+        "title": "Learn the Controls",
+        "desc": "Use the first attempt to understand movement, timing, and objectives."
+      },
+      {
+        "title": "Replay With a Plan",
+        "desc": "Improve one decision each round instead of rushing."
+      }
+    ]
+  },
+  "faqPage": {
+    "items": [
+      {
+        "q": "Is Wool Cruch really free?",
+        "a": "Yes. You can open and play from this site without paying or signing up."
+      },
+      {
+        "q": "What devices can I play on?",
+        "a": "Use a modern desktop, tablet, or mobile browser. Touch and mouse support depend on the embedded game."
+      },
+      {
+        "q": "How does the game work?",
+        "a": "Slide through the lane, gather thread balls, and steer away from obstacles. The challenge comes from reading the route early and choosing the safest line before space closes down."
+      },
+      {
+        "q": "How many levels are there?",
+        "a": "Progression is handled by the embedded game. Expect the challenge to grow as you learn the core loop."
+      },
+      {
+        "q": "Can I play offline?",
+        "a": "No. The page needs an internet connection to load the external HTML5 game."
+      },
+      {
+        "q": "Is my progress saved?",
+        "a": "Any saving depends on the embedded game and browser storage. This site does not require a user profile."
+      },
+      {
+        "q": "Is Wool Cruch safe for children?",
+        "a": "The site adds no chat, no account system, and no in-app purchase flow. Parents should still supervise ads or third-party screens inside the game frame."
+      },
+      {
+        "q": "Do I need to create an account?",
+        "a": "No account is required."
+      }
+    ]
+  },
+  "howToPlayPage": {
+    "intro": "Wool Cruch is a free browser game about careful movement, timing, and route choices. Each run asks you to collect thread while avoiding obstacles that can cut your progress short.",
+    "steps": [
+      {
+        "title": "Open the Game",
+        "desc": "Use the Play page and wait for the game to load fully."
+      },
+      {
+        "title": "Understand the Goal",
+        "desc": "Check what the game asks you to collect, protect, serve, or complete."
+      },
+      {
+        "title": "Make a Controlled Start",
+        "desc": "Play slowly at first so the controls and hazards become clear."
+      }
+    ],
+    "mechanic": {
+      "title": "Collect Wool Without Getting Caught",
+      "desc": "Slide through the lane, gather thread balls, and steer away from obstacles. The challenge comes from reading the route early and choosing the safest line before space closes down."
+    },
+    "difficultyProgression": "Early attempts teach the basic rhythm. Later progress depends on cleaner timing, better priorities, and fewer repeated mistakes.",
+    "tips": [
+      {
+        "title": "Read the lane early",
+        "desc": "Look ahead before moving across the path. The safest line is usually visible a second before you need it."
+      },
+      {
+        "title": "Protect your bundle",
+        "desc": "Thread pickups help, but reckless movement loses more progress than it gains. Avoid hazards first."
+      },
+      {
+        "title": "Move with small corrections",
+        "desc": "Short swipes keep control precise. Wide swings make it harder to recover from sudden obstacles."
+      },
+      {
+        "title": "Choose clean pickups",
+        "desc": "Collect wool that sits on a safe route. Skip risky pieces when they pull you towards danger."
+      },
+      {
+        "title": "Reset your rhythm",
+        "desc": "After a tight obstacle, recentre quickly so the next section starts from a stable position."
+      }
+    ]
+  },
+  "blog": {
+    "headline": "Guides &amp; Strategy",
+    "subheading": "Practical guides for playing Wool Cruch with better decisions and less guesswork.",
+    "introParagraph": "Read concise strategy notes, beginner help, and parent-friendly guidance for Wool Cruch. Every article focuses on useful play advice.",
+    "posts": [
+      {
+        "slug": "getting-started",
+        "title": "Getting Started with Wool Cruch: A Complete Beginner's Guide",
+        "excerpt": "Learn the core loop, controls, and first decisions that make Wool Cruch easier to enjoy from the start.",
+        "category": "Guide",
+        "readTime": "5 min read",
+        "date": "2026-01-01",
+        "icon": "map",
+        "sections": [
+          {
+            "heading": "What Is Wool Cruch?",
+            "paragraphs": [
+              "Wool Cruch is a free puzzle browser game focused on wool collection and obstacle planning. It opens directly in the browser, so players can start without installing an app or creating an account. The first session teaches the basics through direct interaction rather than long menus.",
+              "The best way to approach the game is to watch how each action affects the next one. Strong play comes from steady decisions, not frantic clicking. Treat the opening moments as a quick tutorial, then begin refining routes, upgrades, and timing."
+            ]
+          },
+          {
+            "heading": "How to Open the Game",
+            "paragraphs": [
+              "Use the Play page and let the local game window load. The site points to a local wrapper at /game/index.html, which keeps the play experience consistent while the HTML5 game runs inside the page.",
+              "Desktop players can use mouse controls where supported, and mobile players can use touch controls. If the frame takes a moment to appear, wait for the external game assets to finish loading before refreshing."
+            ]
+          },
+          {
+            "heading": "Your First Five Minutes",
+            "paragraphs": [
+              "Focus on the main objective before chasing a perfect score. Learn what the game rewards, what causes failure, and which actions create the most reliable progress.",
+              "Once the first loop feels natural, start applying one improvement at a time. Collect Wool Without Getting Caught becomes easier when you reduce wasted movement and make each decision solve a specific problem."
+            ]
+          },
+          {
+            "heading": "Ready to Play?",
+            "paragraphs": [
+              "Start with a calm first run, then replay with a clearer plan. Short sessions work well because every attempt reveals a better route, safer timing, or smarter upgrade choice."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "tips-and-tricks",
+        "title": "Top Tips and Tricks for Wool Cruch",
+        "excerpt": "Practical advice for cleaner decisions, fewer mistakes, and better results in Wool Cruch.",
+        "category": "Strategy",
+        "readTime": "7 min read",
+        "date": "2026-01-05",
+        "icon": "lightbulb",
+        "sections": [
+          {
+            "heading": "Master the Fundamentals",
+            "paragraphs": [
+              "Good play starts with the basics: understand the goal, keep control simple, and avoid decisions that create avoidable pressure. Wool Cruch rewards players who stay patient and respond to the current situation.",
+              "Before using advanced tactics, repeat the early sections until the core controls feel automatic. That frees attention for planning and helps you notice small mistakes before they become run-ending problems."
+            ]
+          },
+          {
+            "heading": "Think Before You Act",
+            "paragraphs": [
+              "A quick pause often saves more time than a rushed move. Look at the next obstacle, upgrade, or objective before committing. The strongest choice is the one that keeps future options open.",
+              "When two choices look equal, choose the one with lower risk. Reliable progress matters more than a flashy move that only works when everything goes perfectly."
+            ]
+          },
+          {
+            "heading": "Recognise Patterns Early",
+            "paragraphs": [
+              "Wool Cruch uses repeated situations to teach skill. Once you recognise a pattern, you can react with confidence instead of guessing.",
+              "Pay attention to the moments that cause losses. Most errors come from the same few habits: moving too late, upgrading without a plan, ignoring a safer route, or chasing optional rewards at the wrong time."
+            ]
+          },
+          {
+            "heading": "Advanced Techniques",
+            "paragraphs": [
+              "Look ahead before moving across the path. The safest line is usually visible a second before you need it.",
+              "Thread pickups help, but reckless movement loses more progress than it gains. Avoid hazards first."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "game-benefits",
+        "title": "The Cognitive Benefits of Playing Wool Cruch",
+        "excerpt": "How focused browser play can support planning, attention, and calm problem-solving.",
+        "category": "Science",
+        "readTime": "6 min read",
+        "date": "2026-01-10",
+        "icon": "brain",
+        "sections": [
+          {
+            "heading": "Games and the Brain",
+            "paragraphs": [
+              "Games built around wool collection and obstacle planning ask the brain to connect action with consequence. Players track goals, risks, and timing while adjusting their plan in real time.",
+              "That active loop differs from passive screen time. The player must observe, decide, act, and review the result. This cycle supports attention and makes even short sessions feel mentally engaging."
+            ]
+          },
+          {
+            "heading": "Problem-Solving",
+            "paragraphs": [
+              "Wool Cruch encourages practical problem-solving because each attempt gives clear feedback. A mistake shows what to change, while a successful run confirms which decision worked.",
+              "This kind of feedback helps players build a useful habit: analyse the situation, choose a plan, and adjust without frustration. The skill carries well into other logic and planning tasks."
+            ]
+          },
+          {
+            "heading": "Stress Relief",
+            "paragraphs": [
+              "Focused play can create a simple reset during a busy day. A clear goal, short round length, and immediate feedback help attention settle on one task.",
+              "The key is moderation. A short session gives the benefits of concentration without turning the game into a long distraction. Stop after a natural break point and return later with fresh attention."
+            ]
+          },
+          {
+            "heading": "Safe Screen Time",
+            "paragraphs": [
+              "Wool Cruch does not require chat, social posting, or account creation on this site. That keeps the experience centred on play rather than personal sharing.",
+              "Parents should still supervise younger players and use normal screen-time limits. The best use is a brief, active session where the child explains choices and learns from outcomes."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "how-to-improve",
+        "title": "How to Get Better at Wool Cruch",
+        "excerpt": "A simple improvement plan for building consistency before chasing high scores.",
+        "category": "Strategy",
+        "readTime": "8 min read",
+        "date": "2026-01-15",
+        "icon": "chart",
+        "sections": [
+          {
+            "heading": "Focus on Consistency",
+            "paragraphs": [
+              "Consistency beats speed. A player who makes steady decisions reaches later sections more often and learns more from each attempt.",
+              "Use the same opening approach for a few runs, then change one detail. This makes improvement visible and prevents random guessing from hiding what actually worked."
+            ]
+          },
+          {
+            "heading": "Analyse Your Mistakes",
+            "paragraphs": [
+              "After a failed run, name the cause before restarting. Common causes include late reactions, weak route choices, poor upgrade timing, or ignoring an obvious threat.",
+              "A ten-second review is enough. Identify the mistake, choose a fix, and apply it immediately while the situation is still fresh."
+            ]
+          },
+          {
+            "heading": "Build a Strategy",
+            "paragraphs": [
+              "Short swipes keep control precise. Wide swings make it harder to recover from sudden obstacles.",
+              "Collect wool that sits on a safe route. Skip risky pieces when they pull you towards danger."
+            ]
+          },
+          {
+            "heading": "Practice Regularly",
+            "paragraphs": [
+              "Short regular sessions build skill faster than rare marathon sessions. Ten focused minutes can improve timing, planning, and confidence.",
+              "End on a useful observation rather than a frustrated loss. The next session starts better when you already know what to test."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "parents-guide",
+        "title": "Wool Cruch for Kids: A Parent's Complete Guide",
+        "excerpt": "What parents should know about browser play, safety, and healthy limits for Wool Cruch.",
+        "category": "Family",
+        "readTime": "6 min read",
+        "date": "2026-01-20",
+        "icon": "family",
+        "sections": [
+          {
+            "heading": "Is Wool Cruch Safe for Children?",
+            "paragraphs": [
+              "Wool Cruch can be played directly in the browser on this site without account creation, chat, or user-generated content. That lowers the social risk that often comes with online games.",
+              "The site content is written for general audiences and avoids inappropriate language. Parents should still review the embedded game and use household rules for ads, sound, and play time."
+            ]
+          },
+          {
+            "heading": "What Will My Child Learn?",
+            "paragraphs": [
+              "The game supports planning, attention, and cause-and-effect thinking. Children practise choosing an action, seeing the result, and adjusting their next attempt.",
+              "For best results, ask the child to explain a decision. Talking through a route, upgrade, or mistake turns play into a small problem-solving exercise."
+            ]
+          },
+          {
+            "heading": "Tips for Healthy Screen Time",
+            "paragraphs": [
+              "Set a clear time limit before play begins. A 15 to 25 minute session is enough for entertainment without letting the game crowd out other activities.",
+              "Keep play in a shared space for younger children. Safe browser play works best when parents can see what is on screen and help children close ads or confusing prompts."
+            ]
+          },
+          {
+            "heading": "Ads, Purchases, and Privacy",
+            "paragraphs": [
+              "This site does not ask children to create an account and does not add in-app purchases to the page experience. It also should not use ads targeting children in the surrounding site content.",
+              "The embedded game may load third-party assets from its publisher. Parents who want tighter control should use browser privacy tools, family-safe DNS, or supervised device settings."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
